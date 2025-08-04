@@ -1,0 +1,449 @@
+{
+  "nodes": [
+    {
+      "id": "social_engineering",
+      "label": "Social Engineering 📊0\n- Conference-based Social [...] (L3)",
+      "category": "Social Engineering",
+      "techniques": [
+        "Conference-based Social Engineering techniques"
+      ],
+      "likelihoods": [
+        3
+      ],
+      "attack_ids": [
+        "T1566.002",
+        "T1598.004"
+      ],
+      "tools": [
+        [
+          "GoPhish",
+          "https://github.com/gophish/gophish"
+        ],
+        [
+          "King Phisher",
+          "https://github.com/rsmusllp/king-phisher"
+        ],
+        [
+          "Modlishka",
+          "https://github.com/drk1wi/Modlishka"
+        ],
+        [
+          "evilginx2",
+          "https://github.com/kgretzky/evilginx2"
+        ]
+      ],
+      "conference_validation": {
+        "presentations_count": 0,
+        "validated": false,
+        "confidence_score": 0.0
+      }
+    },
+    {
+      "id": "external_pen_test",
+      "label": "External Pen Test 📊0\n- Conference-based External Pen [...] (L3)",
+      "category": "External Pen Test",
+      "techniques": [
+        "Conference-based External Pen Test techniques"
+      ],
+      "likelihoods": [
+        3
+      ],
+      "attack_ids": [
+        "T1133",
+        "T1190",
+        "T1595"
+      ],
+      "tools": [
+        [
+          "Amass",
+          "https://github.com/owasp-amass/amass"
+        ],
+        [
+          "subfinder",
+          "https://github.com/projectdiscovery/subfinder"
+        ],
+        [
+          "httpx",
+          "https://github.com/projectdiscovery/httpx"
+        ],
+        [
+          "nuclei",
+          "https://github.com/projectdiscovery/nuclei"
+        ],
+        [
+          "nmap",
+          "https://nmap.org/"
+        ],
+        [
+          "masscan",
+          "https://github.com/robertdavidgraham/masscan"
+        ]
+      ],
+      "conference_validation": {
+        "presentations_count": 0,
+        "validated": false,
+        "confidence_score": 0.0
+      }
+    },
+    {
+      "id": "application_&_api_pen_test",
+      "label": "Application & API Pen Test 📊74\n- [...] (L4)\n- [...] (L4)\n- [...] (L4)",
+      "category": "Application & API Pen Test",
+      "techniques": [
+        "Adam%20Zabrocki%20Alexander%20Matrosov%20-%20Glitching%20RISC-V%20chips%20-%20%20MTVEC%20corruption%20for%20hardening%20ISA",
+        "Barak%20Sternberg%20-%20Extension-Land%20-%20%20exploits%20and%20rootkits%20in%20your%20browser%20extensions",
+        "Chad%20Seaman%20-%20UPnProxyPot%20-%20%20fake%20the%20funk%2C%20become%20a%20blackhat%20proxy%2C%20MITM%20their%20TLS%2C%20and%20scrape%20the%20wire"
+      ],
+      "likelihoods": [
+        4,
+        4,
+        4
+      ],
+      "attack_ids": [
+        "T1055",
+        "T1059.007",
+        "T1190"
+      ],
+      "tools": [
+        [
+          "Burp Suite",
+          "https://portswigger.net/burp"
+        ],
+        [
+          "OWASP ZAP",
+          "https://www.zaproxy.org/"
+        ],
+        [
+          "sqlmap",
+          "https://github.com/sqlmapproject/sqlmap"
+        ],
+        [
+          "ffuf",
+          "https://github.com/ffuf/ffuf"
+        ],
+        [
+          "kiterunner",
+          "https://github.com/assetnote/kiterunner"
+        ],
+        [
+          "BloodHound ⭐3",
+          "https://github.com/search?q=BloodHound"
+        ],
+        [
+          "AADInternals ⭐3",
+          "https://github.com/search?q=AADInternals"
+        ],
+        [
+          "ROADtools ⭐3",
+          "https://github.com/search?q=ROADtools"
+        ],
+        [
+          "Responder ⭐2",
+          "https://github.com/search?q=Responder"
+        ]
+      ],
+      "conference_validation": {
+        "presentations_count": 74,
+        "validated": true,
+        "confidence_score": 1.0
+      },
+      "github_repositories": [
+        "https://github.com/cisagov/scubagear",
+        "https://github.com/httpwg/http-extensions/issues/1288",
+        "https://github.com/freeopcua/freeopcua",
+        "https://github.com/gdedrouas/exchange-ad-privesc",
+        "https://github.com/mandatoryprogrammer/paperchaser",
+        "https://github.com/morganc3/1password-exploits",
+        "https://github.com/leechristensen/requestaadrefreshtoken/blob/master/requestaadrefr",
+        "https://github.com/chadillac/upnproxypot",
+        "https://github.com/mtrimoska/pcs",
+        "https://github.com/nxpplugntrust/se05x-openssl-provider"
+      ],
+      "repo_count": 10
+    },
+    {
+      "id": "internal_network_pen_test",
+      "label": "Internal Network Pen Test 📊38\n- [...] (L5)\n- Cedric%20Owens%20- [...] (L5)\n- Jenko%20Hwong%20- [...] (L5)",
+      "category": "Internal Network Pen Test",
+      "techniques": [
+        "Chad%20Seaman%20-%20UPnProxyPot%20-%20%20fake%20the%20funk%2C%20become%20a%20blackhat%20proxy%2C%20MITM%20their%20TLS%2C%20and%20scrape%20the%20wire",
+        "Cedric%20Owens%20-%20Gone%20Apple%20Pickin%20-%20%20Red%20Teaming%20macOS%20Environments%20in%202021",
+        "Jenko%20Hwong%20-%20New%20Phishing%20Attacks%20Exploiting%20OAuth%20Authentication%20Flows"
+      ],
+      "likelihoods": [
+        5,
+        5,
+        5
+      ],
+      "attack_ids": [
+        "T1078",
+        "T1557",
+        "T1558.003",
+        "T1649"
+      ],
+      "tools": [
+        [
+          "BloodHound",
+          "https://github.com/BloodHoundAD/BloodHound"
+        ],
+        [
+          "Responder",
+          "https://github.com/lgandx/Responder"
+        ],
+        [
+          "Impacket",
+          "https://github.com/fortra/impacket"
+        ],
+        [
+          "Certipy",
+          "https://github.com/ly4k/Certipy"
+        ],
+        [
+          "NetExec",
+          "https://github.com/Pennyw0rth/NetExec"
+        ],
+        [
+          "Rubeus",
+          "https://github.com/GhostPack/Rubeus"
+        ],
+        [
+          "Mimikatz",
+          "https://github.com/gentilkiwi/mimikatz"
+        ],
+        [
+          "ROADtools ⭐3",
+          "https://github.com/search?q=ROADtools"
+        ],
+        [
+          "AADInternals ⭐2",
+          "https://github.com/search?q=AADInternals"
+        ]
+      ],
+      "conference_validation": {
+        "presentations_count": 38,
+        "validated": true,
+        "confidence_score": 1.0
+      },
+      "github_repositories": [
+        "https://github.com/cisagov/scubagear",
+        "https://github.com/gdedrouas/exchange-ad-privesc",
+        "https://github.com/xorrior/macostools",
+        "https://github.com/microsoftedge/webview2samples/tree/main/sampleapps/webview2wpfbrowser",
+        "https://github.com/d00mfist/mystikal",
+        "https://github.com/h4wkst3r/kql-queries",
+        "https://github.com/ccob/shwmae",
+        "https://gist.github.com/zjorz/1d454aaa7c8fb7f0a696092b332af49b)",
+        "https://github.com/chadillac/upnproxypot",
+        "https://github.com/moohax/charcuterie"
+      ],
+      "repo_count": 10
+    },
+    {
+      "id": "cloud_/_container",
+      "label": "Cloud / Container 📊160\n- Austin%20Allshouse%20- [...] (L5)\n- Ben%20Kurtz%20- [...] (L5)\n- Bill%20Graydon%20- [...] (L5)",
+      "category": "Cloud / Container",
+      "techniques": [
+        "Austin%20Allshouse%20-%20The%20Mechanics%20of%20Compromising%20Low%20Entropy%20RSA%20Keys",
+        "Ben%20Kurtz%20-%20Offensive%20Golang%20Bonanza%20-%20%20Writing%20Golang%20Malware",
+        "Bill%20Graydon%20-%20Defeating%20Physical%20Intrusion%20Detection%20Alarm%20Wires"
+      ],
+      "likelihoods": [
+        5,
+        5,
+        5
+      ],
+      "attack_ids": [
+        "T1485",
+        "T1526",
+        "T1552.001"
+      ],
+      "tools": [
+        [
+          "AADInternals",
+          "https://github.com/Gerenios/AADInternals"
+        ],
+        [
+          "ROADtools",
+          "https://github.com/dirkjanm/ROADtools"
+        ],
+        [
+          "Pacu",
+          "https://github.com/RhinoSecurityLabs/pacu"
+        ],
+        [
+          "ScoutSuite",
+          "https://github.com/nccgroup/ScoutSuite"
+        ],
+        [
+          "Prowler",
+          "https://github.com/prowler-cloud/prowler"
+        ],
+        [
+          "kubectl",
+          "https://kubernetes.io/docs/reference/kubectl/"
+        ],
+        [
+          "BloodHound ⭐8",
+          "https://github.com/search?q=BloodHound"
+        ],
+        [
+          "Metasploit ⭐5",
+          "https://github.com/search?q=Metasploit"
+        ],
+        [
+          "Burp Suite ⭐4",
+          "https://github.com/search?q=Burp+Suite"
+        ]
+      ],
+      "conference_validation": {
+        "presentations_count": 160,
+        "validated": true,
+        "confidence_score": 1.0
+      },
+      "github_repositories": [
+        "https://github.com/binject/universal/tree/import_address_table",
+        "https://github.com/cisagov/scubagear",
+        "https://github.com/httpwg/http-extensions/issues/1288",
+        "https://github.com/freeopcua/freeopcua",
+        "https://github.com/elfmaster/libelfmaster",
+        "https://github.com/hasherezade/pe_to_shellcode",
+        "https://github.com/klezvirus/syswhispers3",
+        "https://github.com/ahhh/gscripts",
+        "https://github.com/xorrior/macostools",
+        "https://github.com/mandatoryprogrammer/paperchaser"
+      ],
+      "repo_count": 10
+    },
+    {
+      "id": "red_team_/_adversary_emulation",
+      "label": "Red Team / Adversary Emulation 📊140\n- [...] (L4)\n- Ben%20Kurtz%20- [...] (L4)\n- Bill%20Graydon%20- [...] (L4)",
+      "category": "Red Team / Adversary Emulation",
+      "techniques": [
+        "Barak%20Sternberg%20-%20Extension-Land%20-%20%20exploits%20and%20rootkits%20in%20your%20browser%20extensions",
+        "Ben%20Kurtz%20-%20Offensive%20Golang%20Bonanza%20-%20%20Writing%20Golang%20Malware",
+        "Bill%20Graydon%20-%20Defeating%20Physical%20Intrusion%20Detection%20Alarm%20Wires"
+      ],
+      "likelihoods": [
+        4,
+        4,
+        4
+      ],
+      "attack_ids": [
+        "T1020",
+        "T1059",
+        "T1071"
+      ],
+      "tools": [
+        [
+          "Sliver",
+          "https://github.com/BishopFox/sliver"
+        ],
+        [
+          "Cobalt Strike",
+          "https://www.cobaltstrike.com/"
+        ],
+        [
+          "Mythic",
+          "https://github.com/its-a-feature/Mythic"
+        ],
+        [
+          "PoshC2",
+          "https://github.com/nettitude/PoshC2"
+        ],
+        [
+          "Empire",
+          "https://github.com/BC-SECURITY/Empire"
+        ],
+        [
+          "Responder ⭐6",
+          "https://github.com/search?q=Responder"
+        ],
+        [
+          "BloodHound ⭐6",
+          "https://github.com/search?q=BloodHound"
+        ],
+        [
+          "Metasploit ⭐4",
+          "https://github.com/search?q=Metasploit"
+        ],
+        [
+          "ROADtools ⭐4",
+          "https://github.com/search?q=ROADtools"
+        ]
+      ],
+      "conference_validation": {
+        "presentations_count": 140,
+        "validated": true,
+        "confidence_score": 1.0
+      },
+      "github_repositories": [
+        "https://github.com/binject/universal/tree/import_address_table",
+        "https://github.com/klezvirus/koppeling-p",
+        "https://github.com/cisagov/scubagear",
+        "https://github.com/cracked5pider/ekko",
+        "https://github.com/gdedrouas/exchange-ad-privesc",
+        "https://github.com/gosecure/pyrdp",
+        "https://gist.github.com/davidegirardi/61385ae40",
+        "https://github.com/hasherezade/pe_to_shellcode",
+        "https://github.com/klezvirus/syswhispers3",
+        "https://github.com/ahhh/gscripts"
+      ],
+      "repo_count": 10
+    }
+  ],
+  "edges": [
+    {
+      "source": "social_engineering",
+      "target": "external_pen_test"
+    },
+    {
+      "source": "external_pen_test",
+      "target": "application_&_api_pen_test"
+    },
+    {
+      "source": "application_&_api_pen_test",
+      "target": "internal_network_pen_test"
+    },
+    {
+      "source": "internal_network_pen_test",
+      "target": "cloud_/_container"
+    },
+    {
+      "source": "cloud_/_container",
+      "target": "red_team_/_adversary_emulation"
+    }
+  ],
+  "metadata": {
+    "version": "2.0",
+    "enhanced_with_conference_data": true,
+    "conference_intelligence": {
+      "total_presentations": 359,
+      "categories_covered": 4,
+      "unique_tools": 7,
+      "unique_repos": 435
+    },
+    "generation_date": "2025-08-04",
+    "total_attack_techniques": 18,
+    "total_tools": 46,
+    "validation_score": 0.6666666666666666
+  },
+  "conference_insights": {
+    "most_mentioned_tools": {
+      "BloodHound": 24,
+      "Responder": 17,
+      "ROADtools": 15,
+      "AADInternals": 13,
+      "Metasploit": 10,
+      "Burp Suite": 9,
+      "Cobalt Strike": 7
+    },
+    "coverage_by_category": {
+      "Social Engineering": 0,
+      "External Pen Test": 0,
+      "Application & API Pen Test": 74,
+      "Internal Network Pen Test": 38,
+      "Cloud / Container": 160,
+      "Red Team / Adversary Emulation": 140
+    }
+  }
+}

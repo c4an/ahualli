@@ -1,0 +1,20 @@
+{
+  "total_pdfs_processed": 359,
+  "successful_extractions": 354,
+  "failed_extractions": 5,
+  "total_references_found": 3905,
+  "unique_domains": 1401,
+  "github_repos_found": 578,
+  "total_pages_analyzed": 23500,
+  "avg_pages_per_pdf": 65.45961002785515,
+  "topics_distribution": {
+    "appsec": 74,
+    "aws": 127,
+    "azure_entra": 33,
+    "m365": 0,
+    "sharepoint": 0,
+    "microsoft_onprem": 28,
+    "network_exploitation": 10,
+    "red_teaming": 140
+  }
+}

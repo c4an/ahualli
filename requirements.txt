@@ -1,0 +1,96 @@
+# =============================================================================
+# Ahualli Security Research Intelligence Pipeline - Dependencies
+# =============================================================================
+
+# Core dependencies
+pandas>=1.3.0
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+tqdm>=4.62.0
+
+# PDF processing and text extraction
+PyMuPDF>=1.20.0
+
+# Web scraping and automation
+selenium>=4.0.0
+webdriver-manager>=3.8.0
+
+# Interactive menu system dependencies
+dataclasses>=0.6; python_version<"3.7"  # Built-in for Python 3.7+
+
+# Workflow visualization and graph processing (optional)
+networkx>=2.6.0
+matplotlib>=3.5.0
+
+# =============================================================================
+# Security Testing Tools
+# =============================================================================
+# Note: These tools are required for the interactive orchestrator
+# Install via pip or system package manager as needed
+
+# Core penetration testing libraries
+# impacket>=0.10.0          # LDAP, Kerberos, SMB, DCSync tools
+# netexec>=1.0.0            # Network execution and lateral movement
+# certipy-ad>=4.0.0         # Active Directory Certificate Services attacks
+
+# Enhanced enumeration and analysis
+# bloodhound-python>=1.0.0  # Active Directory graph analysis
+
+# =============================================================================
+# System Tools (Kali Linux)
+# =============================================================================
+# These should be installed via apt on Kali Linux:
+#
+# sudo apt update && sudo apt install -y \
+#   responder \
+#   enum4linux \
+#   ldap-utils \
+#   nmap \
+#   avahi-utils \
+#   hashcat \
+#   john \
+#   smbclient \
+#   chromium-browser \
+#   chromium-chromedriver
+
+# =============================================================================
+# PowerShell Integration (Optional)
+# =============================================================================
+# For Azure/M365 and Windows-specific techniques:
+#
+# Install PowerShell Core:
+# curl -sSL https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
+# echo "deb [arch=amd64] https://packages.microsoft.com/repos/microsoft-debian-bullseye-prod bullseye main" | sudo tee /etc/apt/sources.list.d/microsoft.list
+# sudo apt update && sudo apt install -y powershell
+#
+# Install PowerShell modules:
+# pwsh -Command "Install-Module AADInternals -Force"
+# pwsh -Command "Install-Module ROADtools -Force"
+
+# =============================================================================
+# Development and Testing (Optional)
+# =============================================================================
+# pytest>=6.0.0           # Testing framework
+# black>=22.0.0            # Code formatting
+# flake8>=4.0.0            # Linting
+# mypy>=0.900              # Type checking
+
+# =============================================================================
+# Quick Installation Commands
+# =============================================================================
+#
+# Core Python dependencies:
+# pip install -r requirements.txt
+#
+# Security testing tools:
+# pip install impacket netexec certipy-ad bloodhound-python
+#
+# Complete Kali Linux setup:
+# sudo apt update && sudo apt install -y python3-pip bloodhound neo4j
+# sudo apt install -y responder enum4linux ldap-utils nmap avahi-utils hashcat john
+# pip install -r requirements.txt
+# pip install impacket netexec certipy-ad bloodhound-python
+#
+# Verify installation:
+# python ahualli_internal_orchestrator_interactive.py --help
+# python interactive_menu.py  # Test the interactive system
